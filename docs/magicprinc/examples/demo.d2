@@ -1,0 +1,20 @@
+# Кофемашина и дедлайн ☕
+user: Пользователь {
+  mood: "до кофе: 😴"
+  cup: "пустая"
+}
+coffee: Кофемашина {
+  status: "онлайн"
+  beans: "есть"
+}
+ci: CI {
+  status: "ждёт"
+}
+compiler: Компилятор {
+  error: "null pointer в душе"
+}
+user -> coffee: нажать кнопку
+coffee -> user: эспрессо ☕
+user -> compiler: писать код
+compiler -> ci: собрать
+ci -> user: зелёный билд 🟢

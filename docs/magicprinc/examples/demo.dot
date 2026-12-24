@@ -1,0 +1,10 @@
+digraph CI {
+  rankdir=LR;
+  node [shape=box, style="rounded,filled", fillcolor="#FFF8E1"];
+  friday [label="Пятница 🚀"];
+  cat [label="Кот 🐱"];
+  push [label="force push"];
+  ci [label="CI упал 🔴"];
+  fix [label="revert 🟢"];
+  friday -> cat -> push -> ci -> fix;
+}
