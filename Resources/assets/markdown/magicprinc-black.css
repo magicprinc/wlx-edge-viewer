@@ -1,0 +1,59 @@
+@import url("magicprinc.css");
+:root {
+  color-scheme: dark;
+  --ccb-bg: #212830;
+  --ccb-fg: #9198a1;
+  --ccb-border: #3d444d;
+  --ccb-hover-bg: #2a313c;
+  --ccb-hover-fg: #f0f6fc;
+  --ccb-done: #3fb950;
+  --ccb-fail: #f85149;
+}
+
+body {
+  background: #2B2B2B;
+  color: #A9B7C6;
+}
+
+blockquote, h1, h2, h3, h4, h5, h6, table tr {
+  color: #A9B7C6;
+}
+
+/* Tables: Darcula surfaces and borders over the shared light geometry */
+table tr { background: #2B2B2B; }
+table tr:nth-child(2n) { background: #323232; }
+table tr th, table tr td { border-color: #555555; }
+table tr th { background-color: #3C3F41; }
+
+blockquote {
+  background-color: #161b22;
+  border-left-color: #30363d;
+}
+h2 { border-bottom-color: #21262d; }
+
+a { color: #589DF6; }
+
+pre, code, tt, kbd, samp { color: #A9B7C6; }
+pre, code, tt { background-color: #313335; border-color: #555555; }
+pre.hljs, code.hljs { background-color: #313335; }
+/* highlight.js: Darcula syntax colours on #313335 */
+.hljs .hljs-comment, .hljs .hljs-quote { color: #9BA5B0; }
+.hljs .hljs-keyword, .hljs .hljs-doctag, .hljs .hljs-meta .hljs-keyword, .hljs .hljs-template-tag, .hljs .hljs-template-variable, .hljs .hljs-variable.language_ { color: #D98E4F; }
+.hljs .hljs-string, .hljs .hljs-regexp, .hljs .hljs-code { color: #8FBC72; }
+.hljs .hljs-number, .hljs .hljs-literal { color: #7FB0D4; }
+.hljs .hljs-title, .hljs .hljs-section, .hljs .hljs-title.function_, .hljs .hljs-function .hljs-title { color: #FFC66D; }
+.hljs .hljs-built_in, .hljs .hljs-symbol, .hljs .hljs-selector-class, .hljs .hljs-selector-id { color: #B79ACB; }
+.hljs .hljs-type, .hljs .hljs-title.class_, .hljs .hljs-class .hljs-title { color: #A9B7C6; }
+.hljs .hljs-name, .hljs .hljs-tag, .hljs .hljs-selector-tag, .hljs .hljs-selector-pseudo { color: #E8BF6A; }
+.hljs .hljs-attr, .hljs .hljs-attribute { color: #BABABA; }
+.hljs .hljs-meta { color: #BBB529; }
+.hljs .hljs-variable, .hljs .hljs-params, .hljs .hljs-subst { color: #A9B7C6; }
+.hljs .hljs-deletion { color: #FF6B68; }
+.hljs .hljs-addition { color: #8FBC72; }
+
+/* Reading typography: colours only over the shared light layout */
+h1:not(:where(table *)), h2:not(:where(table *)), h3:not(:where(table *)), h4:not(:where(table *)), h5:not(:where(table *)), h6:not(:where(table *)) { color: #E8BF6A; }
+p:not(:where(table *, pre *, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *)) { color: #A9B7C6; }
+
+hr { background-color: #555555; color: #555555; }
+.footnotes hr { background-color: #21262d; }

@@ -1,0 +1,12 @@
+{
+  "project": "magicprinc",
+  "mood": "😎",
+  "bugs": {
+    "open": [
+      { "id": 1, "title": "Кот нажал force push", "severity": "critical", "cat_involved": true },
+      { "id": 2, "title": "Кофе кончился", "severity": "critical", "cat_involved": false }
+    ],
+    "closed": 42,
+    "big_number": 123456789012345678901234567890
+  }
+}

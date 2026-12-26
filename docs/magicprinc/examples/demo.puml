@@ -1,0 +1,11 @@
+@startuml
+actor "Разработчик" as Dev
+participant "Кот 🐱" as Cat
+participant "CI" as CI
+Dev -> CI: push
+Cat -> Cat: наступил на клавиатуру
+Cat -> CI: force push 😼
+CI --> Dev: красный 🔴
+Dev -> CI: revert
+CI --> Dev: зелёный 🟢
+@enduml
